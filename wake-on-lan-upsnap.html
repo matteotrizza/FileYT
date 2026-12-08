@@ -77,8 +77,9 @@ EOF</code></pre>
   <pre><code>sudo ufw allow 8090/tcp</code></pre>
 
   <h2>5. Crea l'account amministratore</h2>
-  <p>Dal terminale del server, con la tua email e una password robusta:</p>
-  <pre><code>docker exec upsnap /app/upsnap superuser upsert <mark>tua@email.it</mark> <mark>PasswordRobusta</mark></code></pre>
+  <p>Dal terminale del server:</p>
+  <pre><code>docker logs upsnap</code></pre>
+  <p>Troverai un URL. Aprilo nel browser e, da lì, configura mail e password dell'account superuser (abbi l'accortezza, se lo stai aprendo da una macchina diversa dal server, di modificare 0.0.0.0 con l'indirizzo IP del server).</p>
 
   <h2>6. Primo accesso e PC da accendere</h2>
   <ol>
